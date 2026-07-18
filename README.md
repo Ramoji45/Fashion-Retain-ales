@@ -1,3 +1,6 @@
+<img width="888" height="537" alt="fashion-dashboard" src="https://github.com/user-attachments/assets/ebe69d11-5df9-41cf-ab26-7ce44c91e956" />
+
+
 # Fashion-Retain-Sales
 The Fashion Retail Sales Dashboard is an end-to-end Data Analytics project that analyzes sales, customer behavior, inventory, and profitability. Using Excel, SQL and Power BI, it demonstrates the complete analytics workflow from data cleaning and analysis to interactive dashboard creation for business decision-making.
 
